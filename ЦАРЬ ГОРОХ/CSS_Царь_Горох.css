@@ -1,0 +1,239 @@
+/* Базовая настройка */
+* {
+    box-sizing: border-box;
+}
+
+/* HTML: <body> — основной фон страницы и цвет текста */
+body {
+    margin: 0;
+    background:
+        radial-gradient(circle at top, rgba(212, 165, 58, 0.14), transparent 28%),
+        linear-gradient(180deg, #5a3414 0%, #4a2a10 45%, #3a210d 100%);
+    font-family: 'Courier New', Courier, monospace;
+    color: #fff8ea;
+    line-height: 1.7;
+}
+
+/* HTML: <header class="hero"> — шапка сайта */
+header.hero {
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+/* Внутренний блок шапки */
+.hero-frame {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px 30px;
+    background: rgba(255, 248, 234, 0.06);
+    border: 2px solid rgba(212, 165, 58, 0.45);
+    border-radius: 22px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.18);
+    position: relative;
+}
+
+/* Верхняя подпись */
+.eyebrow {
+    margin: 0 0 14px;
+    color: #f6d98a;
+    font-size: 0.95rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* Значок */
+.hero-emblem {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    border: 2px solid #d4a53a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #f6d98a;
+    background: rgba(255, 248, 234, 0.05);
+}
+
+/* Подпись под значком */
+.hero-note {
+    margin: 0 0 18px;
+    color: #d8b768;
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+/* HTML: <main> — основное содержимое */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HTML: <h1> — основной заголовок страницы */
+h1 {
+    text-align: center;
+    color: #fff8ea;
+    margin: 15px 0 18px;
+    font-size: 2.6rem;
+    line-height: 1.2;
+}
+
+/* HTML: <h2> — заголовки секций */
+h2 {
+    color: #f6d98a;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+/* HTML: <p> — обычные абзацы */
+p {
+    margin: 0 0 16px;
+}
+
+/* Подзаголовок шапки */
+.hero-subtitle,
+.lead {
+    max-width: 760px;
+    margin: 0 auto 24px;
+    color: #fff8ea;
+    font-size: 1.08rem;
+}
+
+/* Лента */
+.hero-ribbon {
+    margin: 0 auto 24px;
+    padding: 14px 18px;
+    max-width: 760px;
+    background: rgba(212, 165, 58, 0.14);
+    border: 1px solid rgba(212, 165, 58, 0.45);
+    border-radius: 12px;
+    color: #fff0c2;
+    font-weight: bold;
+}
+
+/* Теги */
+.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.hero-tags span {
+    display: inline-block;
+    padding: 10px 16px;
+    background: rgba(255, 248, 234, 0.08);
+    border: 1px solid rgba(212, 165, 58, 0.4);
+    border-radius: 999px;
+    color: #f6d98a;
+    font-size: 0.95rem;
+}
+
+/* HTML: <em> — выделенный курсивом текст */
+em {
+    color: #d4a53a;
+}
+
+/* HTML: <strong> — важные акценты */
+strong {
+    color: #fff0c2;
+}
+
+/* HTML: <img> — изображения */
+img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 5px solid #d4a53a;
+    max-width: 200px;
+    height: auto;
+}
+
+/* Фото Царя Гороха в шапке */
+.hero-photo {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    margin: 15px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* HTML: <p class="slogan"> — слоган */
+.slogan {
+    text-align: center;
+    color: #f6d98a;
+    font-style: italic;
+    margin: 25px 0 20px;
+    font-size: 1.05rem;
+}
+
+/* HTML: <hr class="line_1"> — линия */
+.line_1 {
+    border: none;
+    height: 1px;
+    background-color: #d4a53a;
+    width: 55%;
+    margin: 20px auto 0;
+}
+
+/* HTML: <section class="block_1"> — первый блок */
+.block_1 {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: rgba(255, 248, 234, 0.06);
+    border-radius: 14px;
+    border: 1px solid rgba(212, 165, 58, 0.18);
+}
+
+/* HTML: <section class="works-section"> — остальные блоки */
+.works-section {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: rgba(255, 248, 234, 0.06);
+    border-radius: 14px;
+    border: 1px solid rgba(212, 165, 58, 0.18);
+}
+
+/* Абзацы внутри секций */
+.block_1 p,
+.works-section p {
+    color: #fff8ea;
+    font-size: 1rem;
+}
+
+/* HTML: <ul class="works-list"> и <ol class="works-list"> — списки */
+.works-list {
+    text-align: left;
+    margin: 25px auto 0;
+    padding-left: 24px;
+    max-width: 760px;
+}
+
+/* HTML: <li> — пункты списков */
+.works-list li {
+    color: #f6d98a;
+    margin-bottom: 14px;
+    line-height: 1.7;
+}
+
+/* HTML: <a> — ссылки */
+a {
+    color: #d4a53a;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+/* HTML: <a:hover> — ссылки при наведении */
+a:hover {
+    color: #fff8ea;
+    text-decoration: underline;
+}
